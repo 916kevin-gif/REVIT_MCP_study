@@ -37,8 +37,8 @@ These counts must be derived from source, not copied by memory.
 
 | Item | Current Count | Source of Truth |
 |---|---:|---|
-| Runtime MCP tools | 273 | `registerRevitTools()` from `MCP-Server/src/tools/index.ts` |
-| Domain SOP files | 123 | `domain/*.md` except `domain/README.md`, plus `domain/references/*.md` |
+| Runtime MCP tools | 274 | `registerRevitTools()` from `MCP-Server/src/tools/index.ts` |
+| Domain SOP files | 124 | `domain/*.md` except `domain/README.md`, plus `domain/references/*.md` |
 | Claude skills | 70 | `.claude/skills/*/SKILL.md` |
 
 When these numbers change, update `CLAUDE.md`, `README.md`, `README.zh-TW.md`, `docs/DOCUMENT_AUDIENCE_INVENTORY.md`, and any public site copy that makes grand-total claims. Then run `scripts/verify-qaqc.ps1 -SkipBuild -SkipDeploy`.
@@ -368,6 +368,7 @@ Read the matching file before applying a workflow or calculation.
 | 材料影像, 貼圖遺失, 重連貼圖, relink material images, Appearance Asset, unifiedbitmap | `domain/material-image-relinking.md` |
 | 步行距離, 避難步行距離, 逃生距離, 第93條, walking egress, audit_room_egress, generate_egress_sheet_note | `domain/walking-egress-review.md` |
 | 自動排版, 自動出圖, 圖紙排版, 視埠自動放置, 裝箱, bin packing, set_layout_boundary, auto_layout_sheets | `domain/auto-sheet-layout.md` |
+| 複製連結顯示設定, 複製連結模型顯示方式, Copy Links Display, copy_link_display_settings | `domain/link-display-copy-workflow.md` |
 | 視圖樣板, 篩選器, filter override, 圖形覆寫, 樣板一致化, get_template_filter_overrides, copy_template_filter_overrides | `domain/view-template-filter-override-sync.md` |
 | 送照面積計算式, 樓板面積算式, 面積計算式, floor area formula, create_floor_area_formula | `domain/permit-floor-area-formula.md` |
 | 順序編號, 編號插入, 圖面編號, 跳4, sequence numbering, create_sequence_numbers | `domain/sequence-numbering.md` |

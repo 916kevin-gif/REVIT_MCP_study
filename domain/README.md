@@ -33,7 +33,7 @@
 | `dependent-view-crop-workflow.md` | dependent-view-crop | 從屬視圖、分區出圖 |
 | `walking-egress-review.md` | walking-egress-review | 步行距離、避難步行距離、第93條、逃生距離 |
 
-### 不需要成為 Skill 的 Domain（36 個，含 README）
+### 不需要成為 Skill 的 Domain（37 個，含 README）
 
 | Domain 文件 | 類型 | 不成為 Skill 的原因 |
 |------------|------|-------------------|
@@ -68,6 +68,7 @@
 | `beam-clear-height-check.md` | 檢討方法 | `check_beam_clear_height` 以射線量測梁底至樓板頂淨高與天花內空間；要求值由使用者給定、無預設，尚無專屬 Skill |
 | `mep-spacing-clearance-check.md` | 檢討方法 | `check_mep_spacing` 檢查管線彼此（含保溫、含連結模型）與結構的外緣淨距；預留值由使用者給定、無預設，尚無專屬 Skill |
 | `auto-sheet-layout.md` | 工具方法定義 | `set_layout_boundary` + `auto_layout_sheets` 的範圍框選與二維裝箱（MaxRects）排版規則；未經實機驗證，無專屬 Skill |
+| [`link-display-copy-workflow.md`](link-display-copy-workflow.md) | 工具操作規範 | 複製連結顯示設定時的來源、目標、複製範圍與自訂模型版本限制 |
 | `view-template-filter-override-sync.md` | 工具方法定義 | `get_template_filter_overrides` / `copy_template_filter_overrides` 把樣板篩選器圖形覆寫同步到同類樣板（支援 dryRun）；未經實機驗證，無專屬 Skill |
 | `revit-regenerate-in-subtransaction.md` | 防呆／踩雷 SOP | 不要在 SubTransaction 內為了驗證而 `doc.Regenerate()`、剖面視圖不逐元素 `SetElementOverrides`（Revit 2027 剖面 Key Plan 崩潰，貢獻者回報）；維護者未實機重現，無專屬 Skill |
 | `dwg-double-line-wall-extraction.md` | 工作流程（延伸用法） | 重用 `preview_dwg_beams` 的 `includeGeometry` 取雙線牆中心線，審查後交給 `create_wall`；提案者回報可行、維護者未實機驗證，無專屬 Skill |

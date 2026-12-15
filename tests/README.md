@@ -69,6 +69,19 @@ drop the right-angle triangle preference, switch to banker's rounding, make skip
 the units digit, accept a missing start element, chain row grouping off the previous point);
 all six turned the suite red. A suite that has never been made to fail is not evidence.
 
+## RevitMCP.Tests.LinkDisplayCopy
+
+驗證工作狀態的資料隔離、並行重複提交、連線所屬與取消行為，以及繁體中文 WPF 的逐步頁面、搜尋、勾選保留、不可選連結與版面配置。測試需使用 Revit 2024 建置與本機安裝的相依組件。
+
+```powershell
+dotnet build MCP/RevitMCP.csproj -c Release.R24
+dotnet run --project tests/RevitMCP.Tests.LinkDisplayCopy -p:RevitTestConfiguration=Release.R24
+npm --prefix MCP-Server run build
+node MCP-Server/scripts/test-link-display-copy.mjs
+```
+
+Node 測試涵蓋全部 profile、參數驗證、open 回傳後背景自動執行、重複開窗去重、回應遺失復原、查詢及取消。模型交易、ExternalEvent 排程與不同 AI 客戶端的實際互動需要另外在 Revit 實機驗證。
+
 ## RevitMCP.Tests.PickTools
 
 Covers the pure decision logic behind `pick_points` and `pick_elements`: the `count` and
